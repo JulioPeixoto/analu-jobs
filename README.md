@@ -15,6 +15,7 @@ com muito feedback e trabalho de verdade.
 - **Contratação:** PJ ou bolsa do CNPq(4h)
 - **Horário:** totalmente flexível, você organiza com a faculdade
 - **Local:** remoto (home office)
+- **Residir e estudar** em Aracaju/Sergipe
 
 ### Product Engineer Intern
 
