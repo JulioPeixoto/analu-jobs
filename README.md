@@ -6,6 +6,12 @@ pacientes e financeiro.
 
 Os desafios abaixo saem de problemas que resolvemos no dia a dia. Escolha **um** e resolva.
 
+## Sobre a vaga
+
+- **Contratação:** PJ ou bolsa do CNPq
+- **Horário:** totalmente flexível, você organiza com a faculdade
+- **Local:** remoto (home office)
+
 ## Desafios
 
 ### Backend
