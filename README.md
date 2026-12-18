@@ -97,8 +97,7 @@ dia a dia.
 
 ## Nossa stack
 
-É o que usamos na Analu. Você **não** precisa conhecer tudo, nem usar isso no desafio. Mas, se
-usar, vai ter um gostinho de como é o dia a dia aqui.
+É o que usamos na Analu. Você **não** precisa conhecer tudo, mas usar no desafio seria bom.
 
 **Geral**
 
