@@ -12,7 +12,7 @@ você, escolha **um** desafio e resolva.
 Estamos contratando **2 estagiários**. Ninguém espera que você saiba tudo: você vem pra aprender,
 com muito feedback e trabalho de verdade.
 
-- **Contratação:** PJ ou bolsa do CNPq
+- **Contratação:** PJ ou bolsa do CNPq(4h)
 - **Horário:** totalmente flexível, você organiza com a faculdade
 - **Local:** remoto (home office)
 
