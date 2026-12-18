@@ -39,7 +39,6 @@ Pra quem abre um app e já pensa "eu faria esse botão diferente".
 **Diferenciais**
 
 - Portfólio com telas ou projetos que você desenhou
-- Tailwind CSS
 - Ter feito alguma pesquisa ou teste com usuário
 
 **Ferramentas:** Figma, TypeScript, React, Next.js, Tailwind CSS, Radix UI, Claude
@@ -71,7 +70,6 @@ rodando em produção.
 **Diferenciais**
 
 - Projeto pessoal com LLM (chatbot, agente, automação)
-- Ter escrito testes automatizados
 - Postgres, Redis ou filas
 - Node.js ou Bun
 
