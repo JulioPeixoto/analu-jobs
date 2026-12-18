@@ -75,9 +75,8 @@ rodando em produção.
 
 **Ferramentas:** TypeScript, Bun, Hono, PostgreSQL, Drizzle, Redis, BullMQ, AI SDK, Next.js, Claude
 
-**Desafios recomendados:** qualquer um de [backend](#backend). O
-[Mini agente de agendamento com LLM](./desafios/agente-agendamento-llm.md) é o mais próximo do
-dia a dia.
+**Desafios recomendados:** qualquer um de [backend](#backend) ou de [IA](#ia). Os de IA são os
+mais próximos do dia a dia.
 
 ## Desafios
 
@@ -87,6 +86,11 @@ dia a dia.
 - [Contador de janelas de conversa](./desafios/janelas-de-conversa.md)
 - [Webhook de WhatsApp idempotente com fila](./desafios/webhook-idempotente.md)
 - [Repasse e fechamento mensal](./desafios/repasse-fechamento.md)
+
+### IA
+
+- [RAG com os materiais da clínica](./desafios/rag-materiais-clinica.md)
+- [Context engineering do agente](./desafios/context-engineering.md)
 - [Mini agente de agendamento com LLM](./desafios/agente-agendamento-llm.md) (hard core)
 
 ### Frontend
