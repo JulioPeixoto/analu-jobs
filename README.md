@@ -22,6 +22,44 @@ Os desafios abaixo saem de problemas que resolvemos no dia a dia. Escolha **um**
 - [Inbox de conversas](./desafios/inbox-conversas.md)
 - [Editor de nota com template](./desafios/editor-nota.md)
 
+## Nossa stack
+
+É o que usamos na Analu. Você **não** precisa conhecer tudo, nem usar isso no desafio. Mas, se
+usar, vai ter um gostinho de como é o dia a dia aqui.
+
+**Geral**
+
+- TypeScript em tudo, num monorepo com [Turborepo](https://turbo.build) e [Bun](https://bun.sh)
+- Tipos compartilhados entre o painel e a API
+
+**Frontend (painel da clínica)**
+
+- [Next.js](https://nextjs.org) (App Router) e React
+- [Tailwind CSS](https://tailwindcss.com) e componentes em cima do [Radix UI](https://www.radix-ui.com)
+- [TanStack Query](https://tanstack.com/query) para dados do servidor
+- React Hook Form + [Zod](https://zod.dev) nos formulários
+- [Playwright](https://playwright.dev) para testes end-to-end
+
+**Backend**
+
+- [Hono](https://hono.dev) com RPC tipado (o frontend chama a API com tipos de ponta a ponta) e OpenAPI
+- PostgreSQL com [Drizzle ORM](https://orm.drizzle.team)
+- Filas com [BullMQ](https://docs.bullmq.io) e Redis (mensagens do WhatsApp, lembretes, cobranças)
+- Testes com `bun test`
+
+**IA**
+
+- [AI SDK](https://ai-sdk.dev) para o agente: tool calling, vários modelos e fallback entre provedores
+- Transcrição de áudio do WhatsApp
+- Avaliação do agente com pacientes simulados e juiz automático: é open source, dá uma olhada no
+  [analu-bench](https://github.com/JulioPeixoto/analu-bench)
+
+**Dia a dia**
+
+- Sentry e OpenTelemetry para saber o que acontece em produção
+- GitHub Actions no CI, issues no Linear
+- IA no fluxo de desenvolvimento (Claude Code e afins)
+
 ## Como entregar
 
 1. Resolva num repositório **público** seu no GitHub.
